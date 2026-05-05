@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nairobi Dev Collective – Contact</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Nairobi Dev Collective</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section>
+      <h2>Get in Touch</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Contact Information</legend>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required aria-required="true" />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required aria-required="true" />
+
+          <label for="subject">Subject:</label>
+          <input type="text" id="subject" name="subject" required aria-required="true" />
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" required aria-required="true"></textarea>
+        </fieldset>
+        <fieldset>
+          <legend>Newsletter Subscription</legend>
+          <label for="subscribe" style="display: flex; align-items: center; gap: 0.5rem; color: var(--color-primary); font-family: var(--font-mono);">
+            <input type="checkbox" id="subscribe" name="subscribe" value="yes" style="width: auto; margin: 0;" />
+            Subscribe to our monthly newsletter
+          </label>
+        </fieldset>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Nairobi Dev Collective. All rights reserved.</p>
+  </footer>
+</body>
+</html>
